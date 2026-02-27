@@ -1,0 +1,25 @@
+export enum COLORS {
+  PRIMARY_COLOR = '#1D154F',
+  SECONDARY_COLOR = '#5E6976',
+
+  PRIMARY_BUTTON = '#2E2F32',
+  PRIMARY_BUTTON_HOVER = '#19191A',
+
+  DANGER_COLOR = '#dc3545',
+  DANGER_HOVER = '#c82333',
+  DISABLED_COLOR = '#ccc',
+
+  TEXT_DARK = '#333',
+  TEXT_MEDIUM = '#666',
+  TEXT_LIGHT = '#999',
+  WHITE = 'white',
+
+  CARD_BACKGROUND = '#F7F7F7',
+  CARD_HOVER = '#e8e8e8',
+  CARD_ACTIVE = '#ddd',
+  OVERLAY_BACKGROUND = '#00000099',
+
+  BORDER_COLOR = '#e0e0e0',
+
+  ERROR_COLOR = '#ff6b6b',
+}
